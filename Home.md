@@ -1,5 +1,8 @@
 Welcome to the MicroED wiki!
 
+Data collection, transfer and processing scripts and documentations are in
+[our repository](https://github.com/GKLabIPR/MicroED).
+
 # 設備: Our equipments
 
 - Talos Arctica (200 kV)
