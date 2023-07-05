@@ -16,8 +16,8 @@ Data collection, transfer and processing scripts and documentations are in
 
 # 成果: Publications
 
-- Sasaki, Nakane et al. [Microcrystal Electron Diffraction (MicroED) Structure Determination of a Mechanochemically Synthesized Co-crystal not Affordable from Solution Crystallization](https://pubs.rsc.org/en/content/articlehtml/2023/ce/d2ce01522f), CrystEngComm, 2023
-- Gogoi, Sasaki et al. [Structure elucidation of olanzapine molecular salts by combining mechanochemistry and MicroED](https://chemrxiv.org/engage/chemrxiv/article-details/6438d40c08c86922fff1f519), Cryst. Growth Des., 2023
+- Sasaki, Nakane et al. [Microcrystal Electron Diffraction (MicroED) Structure Determination of a Mechanochemically Synthesized Co-crystal not Affordable from Solution Crystallization](https://doi.org/10.1039/D2CE01522F), CrystEngComm, 2023
+- Gogoi, Sasaki et al. [Structure elucidation of olanzapine molecular salts by combining mechanochemistry and MicroED](https://doi.org/10.1021/acs.cgd.3c00432), Cryst. Growth Des., 2023
 
 # 公開データ: Public datasets
 
