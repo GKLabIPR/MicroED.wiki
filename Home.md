@@ -21,13 +21,20 @@ Data collection, transfer and processing scripts and documentations are in
 
 # 公開データ: Public datasets
 
+From our Talos Arctica/Ceta:
+
 - [XRD-00126 (MicroED datasets of olanzapinium succinate and two impurities)](https://xrda.pdbj.org/entry/126)
 - [XRD-00125 (MicroED dataset of olanzapinium oxalate)](https://xrda.pdbj.org/entry/125)
 - [XRD-00124 (MicroED dataset of clathrate-II ice (?) and hexagonal ice)](https://xrda.pdbj.org/entry/124)
 - [XRD-00109 (MicroED dataset of solid-state synthesized 2:1 co-crystals of 2-aminopyridine and succinic acid)](https://xrda.pdbj.org/entry/109)
+- [XRD-00103 (MicroED dataset of Biotin)](https://xrda.pdbj.org/entry/103)
 - [XRD-00102 (MicroED dataset of Histidine)](https://xrda.pdbj.org/entry/102)
 - [XRD-00101 (MicroED dataset of Sodium Glutamate Monohydrate (Ajinomoto))](https://xrda.pdbj.org/entry/101)  
   See also a companion dataset by X-ray: [XRD-00094 (Sodium Glutamate Monohydrate ("Ajinomoto") from a Rigaku HyPix 6000 detector)](https://xrda.pdbj.org/entry/94)
+- [XRD-00100 (MicroED dataset of Sucrose)](https://xrda.pdbj.org/entry/100)
 - [XRD-00099 (MicroED dataset of Ribitol)](https://xrda.pdbj.org/entry/99)
 - [XRD-00098 (MicroED dataset of Trehalose)](https://xrda.pdbj.org/entry/98)
-- [XRD-00099 (MicroED dataset of Ribitol)](https://xrda.pdbj.org/entry/99)
+
+From other scopes (data processing collaboration):
+- [XRD-00141 (MicroED dataset of histidine collected with Direct Electron Apollo)](https://xrda.pdbj.org/entry/141)
+- [XRD-00140 (MicroED dataset of sodium glutamate collected with Direct Electron Apollo)](https://xrda.pdbj.org/entry/140)
