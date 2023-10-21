@@ -11,10 +11,18 @@ Data collection, transfer and processing scripts and documentations are in
 
 # 利用方法: How to use our facility
 
-- [MicroED 共同利用研究課題](http://www.protein.osaka-u.ac.jp/application/2023micro/)
+以下のどちらかの窓口から相談・申請してください。
+
+- [MicroED 共同利用研究課題 2024 年度](http://www.protein.osaka-u.ac.jp/application/microed%e5%85%b1%e5%90%8c%e5%88%a9%e7%94%a8%e7%a0%94%e7%a9%b6%e8%aa%b2%e9%a1%8c/), [2023 年度](http://www.protein.osaka-u.ac.jp/application/2023micro/)
 - [創薬等先端技術支援基盤プラットフォーム BINDS ](https://www.binds.jp/)
 
-# 成果: Publications
+従来の X 線結晶回折法では解けない試料(1 um 以下のナノ結晶や混合物)を優先しています。結晶が十分に大きいと判断した時は、放射光 X 線を紹介することがあります。また、試料の性状や実験目的によっては、HRTEM や STEM など実空間でのイメージングを推奨することがあります(我々の装置では不可能)。
+
+We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-crystals smaller than 1 um and/or mixtures. When the sample turns out to be large enough, we might refer it to synchrotron X-ray beamlines. Depending on the sample and the goal of the experiment, we might recommend real-space methods such as HRTEM and STEM at other facilities.
+
+# 成果: Publications & Presentations
+
+- 中根 崇智, "High multiplicity MicroED with high-throughput measurements", 第 2 回アグロデザイン学術セミナー 基調講演, 2022 年 12 月 26 日 [講演ビデオ](https://drive.google.com/file/d/1oFo8W2g3ujltLeaoUzaPmu4Xm7h5ndHM/view)
 
 - Sasaki, Nakane et al. [Microcrystal Electron Diffraction (MicroED) Structure Determination of a Mechanochemically Synthesized Co-crystal not Affordable from Solution Crystallization](https://doi.org/10.1039/D2CE01522F), CrystEngComm, 2023
 - Gogoi, Sasaki et al. [Structure elucidation of olanzapine molecular salts by combining mechanochemistry and MicroED](https://doi.org/10.1021/acs.cgd.3c00432), Cryst. Growth Des., 2023
