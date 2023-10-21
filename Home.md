@@ -23,7 +23,6 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 # 成果: Publications & Presentations
 
 - 中根 崇智, "High multiplicity MicroED with high-throughput measurements", 第 2 回アグロデザイン学術セミナー 基調講演, 2022 年 12 月 26 日 [講演ビデオ](https://drive.google.com/file/d/1oFo8W2g3ujltLeaoUzaPmu4Xm7h5ndHM/view)
-
 - Sasaki, Nakane et al. [Microcrystal Electron Diffraction (MicroED) Structure Determination of a Mechanochemically Synthesized Co-crystal not Affordable from Solution Crystallization](https://doi.org/10.1039/D2CE01522F), CrystEngComm, 2023
 - Gogoi, Sasaki et al. [Structure elucidation of olanzapine molecular salts by combining mechanochemistry and MicroED](https://doi.org/10.1021/acs.cgd.3c00432), Cryst. Growth Des., 2023
 
