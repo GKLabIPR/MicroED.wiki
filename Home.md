@@ -22,6 +22,7 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 
 # 成果: Publications & Presentations
 
+- 中根 崇智, [「MicroED：どんな試料に適しているか」](https://www.peptide-soc.jp/pnj/#pnj130) Peptide Newsletter Japan 解説記事, 2023
 - 中根 崇智, "High multiplicity MicroED with high-throughput measurements", 第 2 回アグロデザイン学術セミナー 基調講演, 2022 年 12 月 26 日 [講演ビデオ](https://drive.google.com/file/d/1oFo8W2g3ujltLeaoUzaPmu4Xm7h5ndHM/view)
 - Sasaki, Nakane et al. [Mechanically-Sensitive Fluorochromism by Molecular Domino Transformation in a Schiff Base Crystal](https://chemrxiv.org/engage/chemrxiv/article-details/64deddbe01042bc1cc3e7ccc), preprint, 2023
 - Sasaki, Nakane et al. [Microcrystal Electron Diffraction (MicroED) Structure Determination of a Mechanochemically Synthesized Co-crystal not Affordable from Solution Crystallization](https://doi.org/10.1039/D2CE01522F), CrystEngComm, 2023
