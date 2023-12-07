@@ -46,10 +46,14 @@ From our Talos Arctica/Ceta:
 - [XRD-00098 (MicroED dataset of Trehalose)](https://xrda.pdbj.org/entry/98)
 
 From other scopes (data processing collaboration/consultation):
+- [XRD-00178 (MicroED dataset of tetracycline collected on a Falcon3 detector)](https://xrda.pdbj.org/entry/178) from University of Tokyo
+- [XRD-00177 (MicroED dataset of biotin collected on a Falcon 3 detector)](https://xrda.pdbj.org/entry/177) from University of Tokyo
 - [XRD-00150 (MicroED dataset of nifedipine collected on CRYO ARM 300 II and TVIPS XF416)](https://xrda.pdbj.org/entry/150) from Kyushu University
 - [XRD-00149 (MicroED dataset of dexamethasone collected on CRYO ARM 300 II and TVIPS XF416)](https://xrda.pdbj.org/entry/149) from Kyushu University
 - [XRD-00141 (MicroED dataset of histidine collected with Direct Electron Apollo)](https://xrda.pdbj.org/entry/141) from JEOL
 - [XRD-00140 (MicroED dataset of sodium glutamate collected with Direct Electron Apollo)](https://xrda.pdbj.org/entry/140) from JEOL
+- [XRD-00139 (MicroED dataset of sucrose collected on CRYO ARM 200 II/Gatan Rio)](https://xrda.pdbj.org/entry/139) from Tsukuba University
+- [XRD-00138 (MicroED dataset of sodium glutamate collected on CRYO ARM 200 II/Gatan Rio)](https://xrda.pdbj.org/entry/138) from Tsukuba University
 - [XRD-00137 (MicroED dataset of hemin collected with EPU-D)](https://xrda.pdbj.org/entry/135) from KEK-SBRC
 - [XRD-00136 (MicroED dataset of sodium glutamate collected with EPU-D)](https://xrda.pdbj.org/entry/135) from KEK-SBRC
 - [XRD-00135 (MicroED dataset of biotin collected with EPU-D)](https://xrda.pdbj.org/entry/135) from KEK-SBRC
