@@ -27,6 +27,7 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 - Sasaki, Nakane et al. [Mechanically-Sensitive Fluorochromism by Molecular Domino Transformation in a Schiff Base Crystal](https://chemrxiv.org/engage/chemrxiv/article-details/64deddbe01042bc1cc3e7ccc), preprint, 2023
 - Sasaki, Nakane et al. [Microcrystal Electron Diffraction (MicroED) Structure Determination of a Mechanochemically Synthesized Co-crystal not Affordable from Solution Crystallization](https://doi.org/10.1039/D2CE01522F), CrystEngComm, 2023
 - Gogoi, Sasaki et al. [Structure elucidation of olanzapine molecular salts by combining mechanochemistry and MicroED](https://doi.org/10.1021/acs.cgd.3c00432), Cryst. Growth Des., 2023
+- Aijima, Ueda et al. [Versatile Biaryls and Fused Aromatics through Oxidative Coupling of Hydroquinones with (Hetero)Arenes](https://doi.org/10.1002/slct.202400647), ChemistrySelect, 2024
 
 # 公開データ: Public datasets
 
@@ -48,6 +49,7 @@ From our Talos Arctica/Ceta:
 From other scopes (data processing collaboration/consultation):
 - [XRD-00178 (MicroED dataset of tetracycline collected on a Falcon3 detector)](https://xrda.pdbj.org/entry/178) from University of Tokyo
 - [XRD-00177 (MicroED dataset of biotin collected on a Falcon 3 detector)](https://xrda.pdbj.org/entry/177) from University of Tokyo
+- [XRD-00162 (MicroED dataset of thienothienobenzofurane (Compound 6))](https://xrda.pdbj.org/entry/162) from FBS, UOsaka
 - [XRD-00150 (MicroED dataset of nifedipine collected on CRYO ARM 300 II and TVIPS XF416)](https://xrda.pdbj.org/entry/150) from Kyushu University
 - [XRD-00149 (MicroED dataset of dexamethasone collected on CRYO ARM 300 II and TVIPS XF416)](https://xrda.pdbj.org/entry/149) from Kyushu University
 - [XRD-00141 (MicroED dataset of histidine collected with Direct Electron Apollo)](https://xrda.pdbj.org/entry/141) from JEOL
