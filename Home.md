@@ -33,6 +33,8 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 
 From our Talos Arctica/Ceta:
 
+- [XRD-00251 (MicroED dataset of a tricyclic bromine compound)](https://xrda.pdbj.org/entry/251)
+- [XRD-00250 (MicroED dataset of a Ni complex)](https://xrda.pdbj.org/entry/250)
 - [XRD-00176 (MicroED dataset of Na2SiF6)](https://xrda.pdbj.org/entry/176)
 - [XRD-00126 (MicroED datasets of olanzapinium succinate and two impurities)](https://xrda.pdbj.org/entry/126)
 - [XRD-00125 (MicroED dataset of olanzapinium oxalate)](https://xrda.pdbj.org/entry/125)
