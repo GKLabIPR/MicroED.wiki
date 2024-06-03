@@ -24,10 +24,10 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 
 - 中根 崇智, [「MicroED：どんな試料に適しているか」](https://www.peptide-soc.jp/pnj/#pnj130) Peptide Newsletter Japan 解説記事, 2023
 - 中根 崇智, "High multiplicity MicroED with high-throughput measurements", 第 2 回アグロデザイン学術セミナー 基調講演, 2022 年 12 月 26 日 [講演ビデオ](https://drive.google.com/file/d/1oFo8W2g3ujltLeaoUzaPmu4Xm7h5ndHM/view)
-- Sasaki, Nakane et al. [Mechanically-Sensitive Fluorochromism by Molecular Domino Transformation in a Schiff Base Crystal](https://chemrxiv.org/engage/chemrxiv/article-details/64deddbe01042bc1cc3e7ccc), preprint, 2023
-- Sasaki, Nakane et al. [Microcrystal Electron Diffraction (MicroED) Structure Determination of a Mechanochemically Synthesized Co-crystal not Affordable from Solution Crystallization](https://doi.org/10.1039/D2CE01522F), CrystEngComm, 2023
-- Gogoi, Sasaki et al. [Structure elucidation of olanzapine molecular salts by combining mechanochemistry and MicroED](https://doi.org/10.1021/acs.cgd.3c00432), Cryst. Growth Des., 2023
-- Aijima, Ueda et al. [Versatile Biaryls and Fused Aromatics through Oxidative Coupling of Hydroquinones with (Hetero)Arenes](https://doi.org/10.1002/slct.202400647), ChemistrySelect, 2024
+- Sasaki, Nakane et al. "[Microcrystal Electron Diffraction (MicroED) Structure Determination of a Mechanochemically Synthesized Co-crystal not Affordable from Solution Crystallization](https://doi.org/10.1039/D2CE01522F)", CrystEngComm, 2023
+- Gogoi, Sasaki et al. "[Structure elucidation of olanzapine molecular salts by combining mechanochemistry and MicroED](https://doi.org/10.1021/acs.cgd.3c00432)", Cryst. Growth Des., 2023
+- Aijima, Ueda et al. "[Versatile Biaryls and Fused Aromatics through Oxidative Coupling of Hydroquinones with (Hetero)Arenes](https://doi.org/10.1002/slct.202400647)", ChemistrySelect, 2024
+- Sasaki, Nakane et al. "[Mechanically-Sensitive Fluorochromism by Molecular Domino Transformation in a Schiff Base Crystal](https://doi.org/10.1039/D4TC00406J)", J. Mater. Chem. C, 2024
 
 # 公開データ: Public datasets
 
@@ -36,6 +36,7 @@ From our Talos Arctica/Ceta:
 - [XRD-00251 (MicroED dataset of a tricyclic bromine compound)](https://xrda.pdbj.org/entry/251)
 - [XRD-00250 (MicroED dataset of a Ni complex)](https://xrda.pdbj.org/entry/250)
 - [XRD-00176 (MicroED dataset of Na2SiF6)](https://xrda.pdbj.org/entry/176)
+- [XRD-00142 (MicroED dataset of pigment crystals that show domino transformation)](https://xrda.pdbj.org/entry/142)
 - [XRD-00126 (MicroED datasets of olanzapinium succinate and two impurities)](https://xrda.pdbj.org/entry/126)
 - [XRD-00125 (MicroED dataset of olanzapinium oxalate)](https://xrda.pdbj.org/entry/125)
 - [XRD-00124 (MicroED dataset of clathrate-II ice (?) and hexagonal ice)](https://xrda.pdbj.org/entry/124)
