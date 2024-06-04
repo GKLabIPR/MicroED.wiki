@@ -6,7 +6,7 @@ Data collection, transfer and processing scripts and documentations are in
 # 設備: Our equipments
 
 - Talos Arctica (200 kV)
-- Ceta
+- Ceta or Falcon3
 - Automated data collection with SerialEM
 
 # 利用方法: How to use our facility
