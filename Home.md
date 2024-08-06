@@ -33,6 +33,8 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 
 From our Talos Arctica/Ceta:
 
+- [XRD-00267 (MicroED dataset of 5,10,15,20-tetramesitylporphyrin iron(III) chloride)](https://xrda.pdbj.org/entry/267)
+- [XRD-00266 (MicroED dataset of di-µ-OH-bis(N,N-bis(quinolin-2-ylmethyl)methylamine nickel(II)) complex)](https://xrda.pdbj.org/entry/266)
 - [XRD-00251 (MicroED dataset of a tricyclic bromine compound)](https://xrda.pdbj.org/entry/251)
 - [XRD-00250 (MicroED dataset of a Ni complex)](https://xrda.pdbj.org/entry/250)
 - [XRD-00176 (MicroED dataset of Na2SiF6)](https://xrda.pdbj.org/entry/176)
