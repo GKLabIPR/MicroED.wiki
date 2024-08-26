@@ -36,6 +36,9 @@ From our Talos Arctica/Ceta:
 
 - [XRD-00267 (MicroED dataset of 5,10,15,20-tetramesitylporphyrin iron(III) chloride)](https://xrda.pdbj.org/entry/267)
 - [XRD-00266 (MicroED dataset of di-µ-OH-bis(N,N-bis(quinolin-2-ylmethyl)methylamine nickel(II)) complex)](https://xrda.pdbj.org/entry/266)
+- [XRD-00263 (MicroED dataset of IP-2)](https://xrda.pdbj.org/entry/263)
+- [XRD-00262 (MicroED dataset of BP-2 intermediate and 4,4′-biphenyldicarboxaldehyde)](https://xrda.pdbj.org/entry/262)
+- [XRD-00261 (MicroED dataset of BP-1)](https://xrda.pdbj.org/entry/261)
 - [XRD-00251 (MicroED dataset of a tricyclic bromine compound)](https://xrda.pdbj.org/entry/251)
 - [XRD-00250 (MicroED dataset of a Ni complex)](https://xrda.pdbj.org/entry/250)
 - [XRD-00176 (MicroED dataset of Na2SiF6)](https://xrda.pdbj.org/entry/176)
