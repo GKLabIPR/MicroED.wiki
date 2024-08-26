@@ -28,6 +28,7 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 - Gogoi, Sasaki et al. "[Structure elucidation of olanzapine molecular salts by combining mechanochemistry and MicroED](https://doi.org/10.1021/acs.cgd.3c00432)", Cryst. Growth Des., 2023
 - Aijima, Ueda et al. "[Versatile Biaryls and Fused Aromatics through Oxidative Coupling of Hydroquinones with (Hetero)Arenes](https://doi.org/10.1002/slct.202400647)", ChemistrySelect, 2024
 - Sasaki, Nakane et al. "[Mechanically-Sensitive Fluorochromism by Molecular Domino Transformation in a Schiff Base Crystal](https://doi.org/10.1039/D4TC00406J)", J. Mater. Chem. C, 2024
+- Deka P, Jaiswal et al. "[Analysis of Solid-State Emission of the p-Bis(2,2-dicyanovinyl)benzene Analogue through Combined X-ray, Synchrotron, and Microcrystal Electron Diffraction](https://doi.org/10.1021/acs.cgd.4c00856)", Cryst. Growth Des., 2024
 
 # 公開データ: Public datasets
 
