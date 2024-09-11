@@ -29,7 +29,7 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 - Aijima, Ueda et al. "[Versatile Biaryls and Fused Aromatics through Oxidative Coupling of Hydroquinones with (Hetero)Arenes](https://doi.org/10.1002/slct.202400647)", ChemistrySelect, 2024
 - Sasaki, Nakane et al. "[Mechanically-Sensitive Fluorochromism by Molecular Domino Transformation in a Schiff Base Crystal](https://doi.org/10.1039/D4TC00406J)", J. Mater. Chem. C, 2024
 - Deka P, Jaiswal et al. "[Analysis of Solid-State Emission of the p-Bis(2,2-dicyanovinyl)benzene Analogue through Combined X-ray, Synchrotron, and Microcrystal Electron Diffraction](https://doi.org/10.1021/acs.cgd.4c00856)", Cryst. Growth Des., 2024
-- 佐々木俊之, [「微小結晶電子回折(MicroED, 3D ED)の有機低分子結晶への適用」](https://doi.org/10.5940/jcrsj.66.163) 日本結晶学会誌, 2024 (利用者による実施例の紹介
+- 佐々木俊之, [「微小結晶電子回折(MicroED, 3D ED)の有機低分子結晶への適用」](https://doi.org/10.5940/jcrsj.66.163) 日本結晶学会誌, 2024 (当施設の利用者による実施例の紹介)
 
 # 公開データ: Public datasets
 
