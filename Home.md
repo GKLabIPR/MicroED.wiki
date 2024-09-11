@@ -22,13 +22,14 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 
 # 成果: Publications & Presentations
 
-- 中根 崇智, [「MicroED：どんな試料に適しているか」](https://www.peptide-soc.jp/pnj/#pnj130) Peptide Newsletter Japan 解説記事, 2023
 - 中根 崇智, "High multiplicity MicroED with high-throughput measurements", 第 2 回アグロデザイン学術セミナー 基調講演, 2022 年 12 月 26 日 [講演ビデオ](https://drive.google.com/file/d/1oFo8W2g3ujltLeaoUzaPmu4Xm7h5ndHM/view)
+- 中根 崇智, [「MicroED：どんな試料に適しているか」](https://www.peptide-soc.jp/pnj/#pnj130) Peptide Newsletter Japan 解説記事, 2023
 - Sasaki, Nakane et al. "[Microcrystal Electron Diffraction (MicroED) Structure Determination of a Mechanochemically Synthesized Co-crystal not Affordable from Solution Crystallization](https://doi.org/10.1039/D2CE01522F)", CrystEngComm, 2023
 - Gogoi, Sasaki et al. "[Structure elucidation of olanzapine molecular salts by combining mechanochemistry and MicroED](https://doi.org/10.1021/acs.cgd.3c00432)", Cryst. Growth Des., 2023
 - Aijima, Ueda et al. "[Versatile Biaryls and Fused Aromatics through Oxidative Coupling of Hydroquinones with (Hetero)Arenes](https://doi.org/10.1002/slct.202400647)", ChemistrySelect, 2024
 - Sasaki, Nakane et al. "[Mechanically-Sensitive Fluorochromism by Molecular Domino Transformation in a Schiff Base Crystal](https://doi.org/10.1039/D4TC00406J)", J. Mater. Chem. C, 2024
 - Deka P, Jaiswal et al. "[Analysis of Solid-State Emission of the p-Bis(2,2-dicyanovinyl)benzene Analogue through Combined X-ray, Synchrotron, and Microcrystal Electron Diffraction](https://doi.org/10.1021/acs.cgd.4c00856)", Cryst. Growth Des., 2024
+- 佐々木俊之, [「微小結晶電子回折(MicroED, 3D ED)の有機低分子結晶への適用」](https://doi.org/10.5940/jcrsj.66.163) 日本結晶学会誌, 2024 (利用者による実施例の紹介
 
 # 公開データ: Public datasets
 
