@@ -37,6 +37,8 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 
 From our Talos Arctica/Ceta:
 
+- [XRD-00389 (MicroED datasets of a Pyrazinamide and Benzoic acid mixture)](https://xrda.pdbj.org/entry/388)
+- [XRD-00388 (MicroED datasets of a Pyrazinamide and Salicylic acid mixture)](https://xrda.pdbj.org/entry/388)
 - [XRD-00267 (MicroED dataset of 5,10,15,20-tetramesitylporphyrin iron(III) chloride)](https://xrda.pdbj.org/entry/267)
 - [XRD-00266 (MicroED dataset of di-µ-OH-bis(N,N-bis(quinolin-2-ylmethyl)methylamine nickel(II)) complex)](https://xrda.pdbj.org/entry/266)
 - [XRD-00265 (MicroED dataset of (TACA)2(INA)2@(toluene)0.5)](https://xrda.pdbj.org/entry/265)
