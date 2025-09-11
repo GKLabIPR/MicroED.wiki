@@ -33,11 +33,13 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 - Gogoi et al. "[Tuning of a Hydrogen-Bonded Organic Framework by Liquid-Assisted Mechanosynthesis between Trans-Aconitic Acid and Isonicotinamide](https://doi.org/10.1002/chem.202403427)", Chem. Eur. J, 2024
 - Sakurabayashi et al. "[NMR-Based Rational Drug Design of G:G Mismatch DNA Binding Ligand Trapping Transient Complex via Disruption of a Key Allosteric Interaction](https://doi.org/10.1021/jacs.4c17538)", J. Am. Chem. Soc., 2004 
 - Akiyoshi et al. "[Polymorphism and Thermally Induced Structural Transformation in Semiconducting Cd(II) Coordination Polymers](https://doi.org/10.1021/acs.inorgchem.5c02821)", Inorg. Chem., 2025
+- Bonia et al. "[Beyond Serendipity: Uncovering Novel Ratiometric Urea•24DHBA Cocrystals through Mechanochemistry and MicroED](https://doi.org/10.1039/D5CC03628C)", Chem. Commun., 2025 
 
 # 公開データ: Public datasets
 
 From our Talos Arctica/Ceta:
 
+- [XRD-00390 (MicroED datasets of urea and 2,4-dihydroxybenzoic acid cocrystals)](https://xrda.pdbj.org/entry/390)
 - [XRD-00389 (MicroED datasets of a Pyrazinamide and Benzoic acid mixture)](https://xrda.pdbj.org/entry/388)
 - [XRD-00388 (MicroED datasets of a Pyrazinamide and Salicylic acid mixture)](https://xrda.pdbj.org/entry/388)
 - [XRD-00350 (MicroED datasets of KGF-79 (prepared from KGF-51 and KGF-71))](https://xrda.pdbj.org/entry/350)
