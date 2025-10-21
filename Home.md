@@ -31,7 +31,7 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 - Deka P, Jaiswal et al. "[Analysis of Solid-State Emission of the p-Bis(2,2-dicyanovinyl)benzene Analogue through Combined X-ray, Synchrotron, and Microcrystal Electron Diffraction](https://doi.org/10.1021/acs.cgd.4c00856)", Cryst. Growth Des., 2024
 - 佐々木俊之, [「微小結晶電子回折(MicroED, 3D ED)の有機低分子結晶への適用」](https://doi.org/10.5940/jcrsj.66.163) 日本結晶学会誌, 2024 (当施設の利用者による実施例の紹介)
 - Gogoi et al. "[Tuning of a Hydrogen-Bonded Organic Framework by Liquid-Assisted Mechanosynthesis between Trans-Aconitic Acid and Isonicotinamide](https://doi.org/10.1002/chem.202403427)", Chem. Eur. J, 2024
-- Sakurabayashi et al. "[NMR-Based Rational Drug Design of G:G Mismatch DNA Binding Ligand Trapping Transient Complex via Disruption of a Key Allosteric Interaction](https://doi.org/10.1021/jacs.4c17538)", J. Am. Chem. Soc., 2024 
+- Sakurabayashi et al. "[NMR-Based Rational Drug Design of G:G Mismatch DNA Binding Ligand Trapping Transient Complex via Disruption of a Key Allosteric Interaction](https://doi.org/10.1021/jacs.4c17538)", J. Am. Chem. Soc., 2025 
 - Akiyoshi et al. "[Polymorphism and Thermally Induced Structural Transformation in Semiconducting Cd(II) Coordination Polymers](https://doi.org/10.1021/acs.inorgchem.5c02821)", Inorg. Chem., 2025
 - Bonia et al. "[Beyond Serendipity: Uncovering Novel Ratiometric Urea•24DHBA Cocrystals through Mechanochemistry and MicroED](https://doi.org/10.1039/D5CC03628C)", Chem. Commun., 2025 
 
