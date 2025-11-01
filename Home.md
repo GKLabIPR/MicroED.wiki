@@ -30,10 +30,11 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 - Sasaki, Nakane et al. "[Mechanically-Sensitive Fluorochromism by Molecular Domino Transformation in a Schiff Base Crystal](https://doi.org/10.1039/D4TC00406J)", J. Mater. Chem. C, 2024
 - Deka P, Jaiswal et al. "[Analysis of Solid-State Emission of the p-Bis(2,2-dicyanovinyl)benzene Analogue through Combined X-ray, Synchrotron, and Microcrystal Electron Diffraction](https://doi.org/10.1021/acs.cgd.4c00856)", Cryst. Growth Des., 2024
 - 佐々木俊之, [「微小結晶電子回折(MicroED, 3D ED)の有機低分子結晶への適用」](https://doi.org/10.5940/jcrsj.66.163) 日本結晶学会誌, 2024 (当施設の利用者による実施例の紹介)
-- Gogoi et al. "[Tuning of a Hydrogen-Bonded Organic Framework by Liquid-Assisted Mechanosynthesis between Trans-Aconitic Acid and Isonicotinamide](https://doi.org/10.1002/chem.202403427)", Chem. Eur. J, 2024
+- Gogoi et al. "[Tuning of a Hydrogen-Bonded Organic Framework by Liquid-Assisted Mechanosynthesis between Trans-Aconitic Acid and Isonicotinamide](https://doi.org/10.1002/chem.202403427)", Chem. Eur. J., 2024
 - Sakurabayashi et al. "[NMR-Based Rational Drug Design of G:G Mismatch DNA Binding Ligand Trapping Transient Complex via Disruption of a Key Allosteric Interaction](https://doi.org/10.1021/jacs.4c17538)", J. Am. Chem. Soc., 2025 
 - Akiyoshi et al. "[Polymorphism and Thermally Induced Structural Transformation in Semiconducting Cd(II) Coordination Polymers](https://doi.org/10.1021/acs.inorgchem.5c02821)", Inorg. Chem., 2025
 - Bonia et al. "[Beyond Serendipity: Uncovering Novel Ratiometric Urea•24DHBA Cocrystals through Mechanochemistry and MicroED](https://doi.org/10.1039/D5CC03628C)", Chem. Commun., 2025 
+- Iwai et al. "[Reversible and Massive Structural Transformation in Meltable Cyanido-bridged Coordination Polymer Crystals](https://doi.org/10.1002/chem.202502640)", Chem. Eur. J., 2025
 
 # 公開データ: Public datasets
 
@@ -43,6 +44,7 @@ From our Talos Arctica/Ceta:
 - [XRD-00389 (MicroED datasets of a Pyrazinamide and Benzoic acid mixture)](https://xrda.pdbj.org/entry/388)
 - [XRD-00388 (MicroED datasets of a Pyrazinamide and Salicylic acid mixture)](https://xrda.pdbj.org/entry/388)
 - [XRD-00350 (MicroED datasets of KGF-79 (prepared from KGF-51 and KGF-71))](https://xrda.pdbj.org/entry/350)
+- [XRD-00283 (MicroED datasets of 3D KCd[Cu(CN)2]3 and 2D K2Cu3(CN)5)](https://xrda.pdbj.org/entry/283)
 - [XRD-00267 (MicroED dataset of 5,10,15,20-tetramesitylporphyrin iron(III) chloride)](https://xrda.pdbj.org/entry/267)
 - [XRD-00266 (MicroED dataset of di-µ-OH-bis(N,N-bis(quinolin-2-ylmethyl)methylamine nickel(II)) complex)](https://xrda.pdbj.org/entry/266)
 - [XRD-00265 (MicroED dataset of (TACA)2(INA)2@(toluene)0.5)](https://xrda.pdbj.org/entry/265)
