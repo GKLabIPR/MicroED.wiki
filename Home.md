@@ -9,6 +9,8 @@ Data collection, transfer and processing scripts and documentations are in
 - Ceta or Falcon3
 - Automated data collection with SerialEM
 
+**Great news**: we will get a new 200 kV microscope dedicated to MicroED in early 2026!
+
 # 利用方法: How to use our facility
 
 以下のどちらかの窓口から相談・申請してください。共同利用研究課題は原則として年 1 度の公募ですが、それ以外の時期でも、緊急課題などの形で対応できることがありますので、まずはご相談ください。BINDS は随時募集しています。
@@ -35,6 +37,7 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 - Akiyoshi et al. "[Polymorphism and Thermally Induced Structural Transformation in Semiconducting Cd(II) Coordination Polymers](https://doi.org/10.1021/acs.inorgchem.5c02821)", Inorg. Chem., 2025
 - Bonia et al. "[Beyond Serendipity: Uncovering Novel Ratiometric Urea•24DHBA Cocrystals through Mechanochemistry and MicroED](https://doi.org/10.1039/D5CC03628C)", Chem. Commun., 2025 
 - Iwai et al. "[Reversible and Massive Structural Transformation in Meltable Cyanido-bridged Coordination Polymer Crystals](https://doi.org/10.1002/chem.202502640)", Chem. Eur. J., 2025
+- Takanori Nakane, "MicroED: high-multiplicity approach and remaining issues" remote presentation in AsCA satellite workshop "Exploring New Frontiers in Electron Microscopy-driven Structural Studies", 2025, Dec 9th ([slides](https://drive.google.com/file/d/1wooBLCRB2nGMEBsEgG9DKB0jbCa6fO31/view?usp=sharing) and [recording](https://drive.google.com/file/d/1g3Qn2Y0evD0N6WK51uXqw0Ftuf2GowYl/view?usp=drive_link))
 
 # 公開データ: Public datasets
 
