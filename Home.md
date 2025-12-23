@@ -72,6 +72,7 @@ From our Talos Arctica/Ceta:
 - [XRD-00098 (MicroED dataset of Trehalose)](https://xrda.pdbj.org/entry/98)
 
 From other scopes (data processing collaboration/consultation):
+- [XRD-00473 (MicroED dataset of terpyridine)](https://xrda.pdbj.org/entry/473) from University of Tsukuba
 - [XRD-00178 (MicroED dataset of tetracycline collected on a Falcon3 detector)](https://xrda.pdbj.org/entry/178) from University of Tokyo
 - [XRD-00177 (MicroED dataset of biotin collected on a Falcon 3 detector)](https://xrda.pdbj.org/entry/177) from University of Tokyo
 - [XRD-00162 (MicroED dataset of thienothienobenzofurane (Compound 6))](https://xrda.pdbj.org/entry/162) from FBS, UOsaka
