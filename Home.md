@@ -13,12 +13,15 @@ Data collection, transfer and processing scripts and documentations are in
 
 # 利用方法: How to use our facility
 
-以下のどちらかの窓口から相談・申請してください。共同利用研究課題は原則として年 1 度の公募ですが、それ以外の時期でも、緊急課題などの形で対応できることがありますので、まずはご相談ください。BINDS は随時募集しています。
+以下のどちらかの窓口から相談・申請してください。測定希望だけでなく、他施設で測定したがうまく解けないデータの解析相談も可能です。
+
+共同利用研究課題は原則として年 1 度の公募ですが、それ以外の時期でも、緊急課題などの形で対応できることがありますので、まずはご相談ください。学際ハブ拠点と BINDS は随時募集しています。
 
 - [MicroED 共同利用研究課題 2026 年度](https://www.protein.osaka-u.ac.jp/application/2026kozokaiseki/), [2025 年度](http://www.protein.osaka-u.ac.jp/application/2025microed/), [2024 年度](http://www.protein.osaka-u.ac.jp/application/2024micro/), [2023 年度](http://www.protein.osaka-u.ac.jp/application/2023micro/)
+- 学際領域展開ハブ形成プログラム [多プローブ × 多対象 × 多階層のマルチ 3 構造科学拠点形成](https://www.multi3.jp/contact.html)
 - [創薬等先端技術支援基盤プラットフォーム BINDS](https://www.binds.jp/)
 
-従来の X 線結晶回折法では解けない試料(1 um 以下のナノ結晶や混合物)を優先しています。結晶が十分に大きいと判断した時は、放射光 X 線を紹介することがあります。また、試料の性状や実験目的によっては、HRTEM や STEM など実空間でのイメージングを推奨することがあります(我々の装置では不可能)。
+従来の X 線結晶回折法では解けない試料(1 um 以下のナノ結晶や混合物)を優先しています。結晶が十分に大きいと判断した時は、[SPring-8 蛋白研専用ビームライン BL44XU](https://www.protein.osaka-u.ac.jp/rcsfp/supracryst/research/beamline/) など放射光 X 線を紹介することがあります。また、試料の性状や実験目的によっては、HRTEM や STEM など実空間でのイメージングを推奨することがあります(我々の装置では不可能)。
 
 We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-crystals smaller than 1 um and/or mixtures. When the sample turns out to be large enough, we might refer it to synchrotron X-ray beamlines. Depending on the sample and the goal of the experiment, we might recommend real-space methods such as HRTEM and STEM at other facilities.
 
