@@ -5,11 +5,11 @@ Data collection, transfer and processing scripts and documentations are in
 
 # 設備: Our equipments
 
-- Talos Arctica (200 kV)
-- Ceta or Falcon3
+- TFS Talos Arctica (200 kV) with Ceta and Falcon3 (integrating mode)
+- JEOL CRYO ARM 200 II (200 kV) with Direct Electron Apollo (counting mode)
 - Automated data collection with SerialEM
 
-**Great news**: we will get a new 200 kV microscope dedicated to MicroED in early 2026!
+NEW!: CRYO ARM 200 was installed on 2026.
 
 # 利用方法: How to use our facility
 
