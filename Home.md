@@ -45,7 +45,7 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 - Takanori Nakane, "MicroED: high-multiplicity approach and remaining issues" remote presentation in AsCA satellite workshop "Exploring New Frontiers in Electron Microscopy-driven Structural Studies", 2025, Dec 9th ([slides](https://drive.google.com/file/d/1wooBLCRB2nGMEBsEgG9DKB0jbCa6fO31/view?usp=sharing) and [recording](https://drive.google.com/file/d/1g3Qn2Y0evD0N6WK51uXqw0Ftuf2GowYl/view?usp=drive_link))
 - Masuda et al. "[Structural Characterization of a Desolvated Flexible Porous Coordination Polymer Using MicroED](https://doi.org/10.1021/acs.cgd.5c01361)", Cryst. Growth Des., 2025
 - Ishikawa et al. "[Crystal structure determination of an Fe II azo aldehyde complex \[Fe(C14 H11 N2 O3)2 (H2O)2\] by MicroED](https://doi.org/10.1107/S2056989026004755)" Acta Cryst. E, 2026
-- A paper on COF (accepted; coming soon!)
+- Hirota et al. "[Crystalline 3D covalent organic frameworks with nbo topology](https://doi.org/10.1126/sciadv.aeg6230)" Sci. Adv., 2026
 
 # 公開データ: Public datasets
 
@@ -55,6 +55,7 @@ From our CRYO ARM 200/Apollo:
 
 From our Talos Arctica/Ceta:
 
+- [XRD-00503 (MicroED dataset of TCTP 3D COF)](https://xrda.pdbj.org/entry/503)
 - [XRD-00515 (MicroED datasets of tartrate salts)](https://xrda.pdbj.org/entry/515)
 - [XRD-00469 (MicroED datasets of a Fe II azo aldehyde complex [Fe(C14 H11 N2 O3)2 (H2O)2] and two contaminants)](https://xrda.pdbj.org/entry/469)
 - [XRD-00419 (MicroED datasets of \[Cu(CF3SO3)2(bpp2)\])](https://xrda.pdbj.org/preview-entry/419)
