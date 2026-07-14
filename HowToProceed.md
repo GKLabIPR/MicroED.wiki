@@ -41,6 +41,7 @@ PXRD や WAXS などでピークが全く立たない試料はアモルファス
 サンプル量が許す限り、事前に PXRD の確認をお願いします。
 定量性は不要ですので、単結晶用ピンの先をオイルで濡らして粉末を少しつけて、単結晶回折計に載せ、高角まで、点なり弧なりリングなりが出ることを確認できれば大丈夫です。
 こうすれば、PXRD 専用機と違って、ほとんど試料を使わずに結晶性を確認できます。
+RIGAKU アプリケーションノート "[Micro Powder Diffraction on XtaLAB Synergy Single Crystal Diffractometers](https://rigaku.com/products/crystallography/x-ray-diffraction/application-notes/smx027-micro-powder-diffraction-xtalab?setLang=english)" が参考になります。
 
 # 望ましい試料の性状
 
