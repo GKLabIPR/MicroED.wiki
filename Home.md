@@ -46,22 +46,26 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 - Masuda et al. "[Structural Characterization of a Desolvated Flexible Porous Coordination Polymer Using MicroED](https://doi.org/10.1021/acs.cgd.5c01361)", Cryst. Growth Des., 2025
 - Ishikawa et al. "[Crystal structure determination of an Fe II azo aldehyde complex \[Fe(C14 H11 N2 O3)2 (H2O)2\] by MicroED](https://doi.org/10.1107/S2056989026004755)" Acta Cryst. E, 2026
 - Hirota et al. "[Crystalline 3D covalent organic frameworks with nbo topology](https://doi.org/10.1126/sciadv.aeg6230)" Sci. Adv., 2026
+- Tani et al. "[Vapor-induced miscibility switching and optical response in a functional molecular liquid–pillar\[5\]arene system](https://doi.org/10.1039/d6sc03713e)" Chem. Sci. (2026)
 
 # 公開データ: Public datasets
 
 From our CRYO ARM 200/Apollo:
 
+- [XRD-00563 (MicroED dataset of a Cu porphyrin hydrogen-bonded framework)](https://xrda.pdbj.org/entry/563)  
+  See also a companion X-ray dataset [XRD-00562 (X-ray dataset of a Cu porphyrin hydrogen-bonded framework)](https://xrda.pdbj.org/entry/562)  
 - [XRD-00558 (MicroED dataset of [Au(dppe)2]Au(CN)2)](https://xrda.pdbj.org/entry/558)
 
 From our Talos Arctica/Ceta:
 
-- [XRD-00503 (MicroED dataset of TCTP 3D COF)](https://xrda.pdbj.org/entry/503)
 - [XRD-00515 (MicroED datasets of tartrate salts)](https://xrda.pdbj.org/entry/515)
+- [XRD-00503 (MicroED dataset of TCTP 3D COF)](https://xrda.pdbj.org/entry/503)
 - [XRD-00469 (MicroED datasets of a Fe II azo aldehyde complex [Fe(C14 H11 N2 O3)2 (H2O)2] and two contaminants)](https://xrda.pdbj.org/entry/469)
 - [XRD-00419 (MicroED datasets of \[Cu(CF3SO3)2(bpp2)\])](https://xrda.pdbj.org/preview-entry/419)
 - [XRD-00390 (MicroED datasets of urea and 2,4-dihydroxybenzoic acid cocrystals)](https://xrda.pdbj.org/entry/390)
 - [XRD-00389 (MicroED datasets of a Pyrazinamide and Benzoic acid mixture)](https://xrda.pdbj.org/entry/388)
 - [XRD-00388 (MicroED datasets of a Pyrazinamide and Salicylic acid mixture)](https://xrda.pdbj.org/entry/388)
+- [XRD-00387 (MicroED dataset of (DMOS-BrTn)(P5A)2)](https://xrda.pdbj.org/entry/387)
 - [XRD-00350 (MicroED datasets of KGF-79 (prepared from KGF-51 and KGF-71))](https://xrda.pdbj.org/entry/350)
 - [XRD-00283 (MicroED datasets of 3D KCd[Cu(CN)2]3 and 2D K2Cu3(CN)5)](https://xrda.pdbj.org/entry/283)
 - [XRD-00267 (MicroED dataset of 5,10,15,20-tetramesitylporphyrin iron(III) chloride)](https://xrda.pdbj.org/entry/267)
