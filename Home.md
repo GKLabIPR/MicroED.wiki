@@ -46,7 +46,7 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 - Masuda et al. "[Structural Characterization of a Desolvated Flexible Porous Coordination Polymer Using MicroED](https://doi.org/10.1021/acs.cgd.5c01361)", Cryst. Growth Des., 2025
 - Ishikawa et al. "[Crystal structure determination of an Fe II azo aldehyde complex \[Fe(C14 H11 N2 O3)2 (H2O)2\] by MicroED](https://doi.org/10.1107/S2056989026004755)" Acta Cryst. E, 2026
 - Hirota et al. "[Crystalline 3D covalent organic frameworks with nbo topology](https://doi.org/10.1126/sciadv.aeg6230)" Sci. Adv., 2026
-- Tani et al. "[Vapor-induced miscibility switching and optical response in a functional molecular liquid–pillar\[5\]arene system](https://doi.org/10.1039/d6sc03713e)" Chem. Sci. (2026)
+- Tani et al. "[Vapor-induced miscibility switching and optical response in a functional molecular liquid–pillar\[5\]arene system](https://doi.org/10.1039/d6sc03713e)" Chem. Sci., 2026
 
 # 公開データ: Public datasets
 
