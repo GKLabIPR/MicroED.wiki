@@ -5,7 +5,7 @@ MicroED は発展途上の手法であり、測定や解析も、試料ごとに
 MicroED で得られた構造を論文化する際は、解析担当の中根 特任准教授・電子顕微鏡が専門の川本准教授・PI の栗栖教授の **3 名を共著者**としていただくようお願いします。
 MicroED **測定・解析の method の執筆はこちらが担当**します。
 
-学会発表については、共著者を多数にしないのが慣例な分野の場合は共著にしなくともよいですが、謝辞に記載をお願いします。
+また、謝辞・グラント欄に、以下の記載もお願いします。
 
 > MicroED at IPR is partly supported by Research Support Project for Life Science and Drug Discovery (BINDS) from AMED under grant No. JP25ama121001 and by MEXT Promotion of Development of a Joint Usage/Research System Project: Coalition of Universities for Research Excellence Program (CURE) Grant Number JPMXP1324134721.
 
@@ -16,6 +16,8 @@ JP25ama121001 の 25 の部分は年度です。例えば、2024 年に測定し
 > This work was performed in part using the Microcrystal Electron Diffraction under the Collaborative Research Program of Institute for Protein Research, The University of Osaka, MEDCR-25-02.
 
 ここも 25 は年度です。あなたの課題が採択されていた年号に合わせてください。
+
+学会発表については、共著者を多数にしないのが慣例な分野の場合は共著にしなくともよいですが、謝辞に記載をお願いします。
 
 # 分担範囲
 
