@@ -7,6 +7,16 @@ MicroED **測定・解析の method の執筆はこちらが担当**します。
 
 学会発表については、共著者を多数にしないのが慣例な分野の場合は共著にしなくともよいですが、謝辞に記載をお願いします。
 
+> MicroED at IPR is partly supported by Research Support Project for Life Science and Drug Discovery (BINDS) from AMED under grant No. JP25ama121001 and by MEXT Promotion of Development of a Joint Usage/Research System Project: Coalition of Universities for Research Excellence Program (CURE) Grant Number JPMXP1324134721.
+
+JP25ama121001 の 25 の部分は年度です。例えば、2024 年に測定して 2025 年に論文化した場合は JP24ama121001 and JP25ama121001 となります。これらの予算は電子顕微鏡の設置・維持のみならず、解析技術の高度化にも活用されています。
+
+蛋白研共同利用課題を利用した場合は、その旨も明記してください。
+
+> This work was performed in part using the Microcrystal Electron Diffraction under the Collaborative Research Program of Institute for Protein Research, The University of Osaka, MEDCR-25-02.
+
+ここも 25 は年度です。あなたの課題が採択されていた年号に合わせてください。
+
 # 分担範囲
 
 多数の結晶からのデータ測定後、クラスタリング等の解析を行い、良質で同型性が高い結晶のデータを組み合わせて hkl ファイルを作り、位相をつけて初期モデルを得ます。
