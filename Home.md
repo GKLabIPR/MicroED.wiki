@@ -47,6 +47,7 @@ We prioritize samples that are not amenable to X-ray crystallography, e.g. nano-
 - Ishikawa et al. "[Crystal structure determination of an Fe II azo aldehyde complex \[Fe(C14 H11 N2 O3)2 (H2O)2\] by MicroED](https://doi.org/10.1107/S2056989026004755)" Acta Cryst. E, 2026
 - Hirota et al. "[Crystalline 3D covalent organic frameworks with nbo topology](https://doi.org/10.1126/sciadv.aeg6230)" Sci. Adv., 2026
 - Tani et al. "[Vapor-induced miscibility switching and optical response in a functional molecular liquid–pillar\[5\]arene system](https://doi.org/10.1039/d6sc03713e)" Chem. Sci., 2026
+- Minamoto et al. "[Heat- and Stir-Induced Dehydration and Crystallization of a Model Compound of Two Repeating Units of Poly(Nisopropylacrylamide) in Aqueous Solution](https://doi.org/10.1021/acs.jpcb.6c05850)" J. Phys. Chem. B, 2026
 
 # 公開データ: Public datasets
 
@@ -58,6 +59,7 @@ From our CRYO ARM 200/Apollo:
 
 From our Talos Arctica/Ceta:
 
+- [XRD-00543 (MicroED datasets of N,N’-di(isopropyl)-2-methylglutaramide (dNIPA))](https://xrda.pdbj.org/entry/543)
 - [XRD-00515 (MicroED datasets of tartrate salts)](https://xrda.pdbj.org/entry/515)
 - [XRD-00503 (MicroED dataset of TCTP 3D COF)](https://xrda.pdbj.org/entry/503)
 - [XRD-00469 (MicroED datasets of a Fe II azo aldehyde complex [Fe(C14 H11 N2 O3)2 (H2O)2] and two contaminants)](https://xrda.pdbj.org/entry/469)
